@@ -14,7 +14,7 @@ import com.serra.beans.Reino;
 
 public class Main {
     public static void main(String[] args) {
-        pruebaPersonajeDAO();
+        pruebaJuegoDAO();
     }
 
     public static void pruebaJuegoDAO(){
